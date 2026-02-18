@@ -1,15 +1,14 @@
-﻿using System;
+﻿
+using System;
 
 class Program
 {
     static void Main()
     {
-        Shape shape1 = new Circle();
-        Shape shape2 = new Rectangle();
-        Shape shape3 = new Triangle();
+        IPayment payment1 = new CreditCardPayment();
+        IPayment payment2 = new ZellalPayment();
 
-        shape1.Draw();
-        shape2.Draw();
-        shape3.Draw();
+        payment1.ProcessPayment();
+        payment2.ProcessPayment();
     }
 }
